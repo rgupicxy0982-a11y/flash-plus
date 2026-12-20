@@ -6,7 +6,7 @@
 
     <application
         android:theme="@android:style/Theme.Material.Light.NoActionBar"
-        android:label="FLASH PLUS" android:icon="@drawable/flash_icon"
+        android:label="FLASH PLUS" android:icon="@mipmap/flash_icon"
         android:usesCleartextTraffic="true">
 
         <activity
