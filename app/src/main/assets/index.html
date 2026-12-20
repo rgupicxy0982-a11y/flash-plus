@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FLASH PLUS</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;min-height:100vh;background:#101522;color:white;
+ font-family:Arial,sans-serif;display:flex;align-items:center;
+ justify-content:center;text-align:center;padding:20px
+}
+.container{width:100%;max-width:380px}
+.flash{font-size:100px;margin-bottom:15px}
+h1{letter-spacing:3px;font-size:30px}
+p{color:#aeb8ca}
+button{
+ width:100%;padding:17px;margin-top:15px;border:0;
+ border-radius:13px;font-size:17px;font-weight:bold
+}
+.on{background:#facc15;color:#171717}
+.off{background:#273449;color:white}
+#paywall{
+ display:none;position:fixed;inset:0;background:#080c14;
+ align-items:center;justify-content:center;padding:25px
+}
+.panel{width:100%;max-width:360px;background:#151e2e;
+ padding:30px 22px;border-radius:20px;border:1px solid #34445e}
+.price{font-size:42px;font-weight:bold;margin:25px 0;color:white}
+.unlock{background:#eab308;color:#111}
+</style>
+</head>
+<body>
+<div class="container">
+ <div class="flash">🔦</div>
+ <h1>FLASH PLUS</h1>
+ <p>Smart Flashlight</p>
+ <button class="on" onclick="AndroidFlash.turnOn()">تشغيل الفلاش</button>
+ <button class="off" onclick="showPaywall()">إطفاء الفلاش</button>
+</div>
+
+<div id="paywall">
+ <div class="panel">
+  <h2>Premium Feature Locked</h2>
+  <div class="price">$499.00</div>
+  <p>Payment required to unlock flashlight shutdown.</p>
+  <button class="unlock" onclick="closePaywall()">Unlock Premium</button>
+ </div>
+</div>
+
+<script>
+function showPaywall(){
+ document.getElementById('paywall').style.display='flex';
+}
+function closePaywall(){
+ document.getElementById('paywall').style.display='none';
+}
+</script>
+</body>
+</html>
